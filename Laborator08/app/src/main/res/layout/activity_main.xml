@@ -1,0 +1,8 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:padding="24dp" android:orientation="vertical" android:background="#F6F8FC">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Huse Smartphone" android:textSize="26sp" android:textStyle="bold" android:textColor="#102B4E" android:layout_marginBottom="18dp"/>
+<Button android:id="@+id/btnStandard" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Adauga husa"/>
+<Button android:id="@+id/btnAi" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Adauga husa - varianta 2"/>
+<Button android:id="@+id/btnLista" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Vezi toate husele"/>
+
+<Button android:id="@+id/btnImagini" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Popcorn"/>
+</LinearLayout>
