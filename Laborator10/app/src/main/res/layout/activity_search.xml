@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="16dp">
+    <EditText android:id="@+id/textCautare" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Model" android:inputType="text" />
+    <Button android:id="@+id/butonCautare" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Cauta" />
+    <EditText android:id="@+id/pretMaxim" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Pret maxim" android:inputType="numberDecimal" />
+    <Button android:id="@+id/cautaPret" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Cauta dupa pret" />
+    <ListView android:id="@+id/rezultate" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" />
+</LinearLayout>
