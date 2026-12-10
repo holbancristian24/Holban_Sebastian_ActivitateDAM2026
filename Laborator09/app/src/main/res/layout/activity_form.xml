@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="#F9FAFB">
+<LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="22dp">
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Adauga o husa" android:textColor="#102B4E" android:textStyle="bold" android:textSize="25sp" android:layout_marginBottom="8dp"/>
+<TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Completeaza datele husei de smartphone" android:textColor="#61718B" android:textSize="14sp" android:layout_marginBottom="20dp"/>
+<EditText android:id="@+id/inputModel" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Model telefon / nume husa" android:inputType="textCapWords"/>
+<EditText android:id="@+id/inputPret" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Pret (lei)" android:inputType="numberDecimal"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Tip husa" android:layout_marginTop="14dp" android:textStyle="bold"/>
+<RadioGroup android:id="@+id/grupTip" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+<RadioButton android:id="@+id/radioSilicon" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Silicon" android:checked="true"/>
+<RadioButton android:id="@+id/radioPiele" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Piele"/>
+</RadioGroup>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Culoare" android:layout_marginTop="12dp" android:textStyle="bold"/>
+<Spinner android:id="@+id/spinnerCuloare" android:layout_width="match_parent" android:layout_height="50dp" android:entries="@array/culori"/>
+<CheckBox android:id="@+id/checkApa" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Rezistenta la apa"/>
+<Switch android:id="@+id/switchGarantie" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Garantie inclusa"/>
+<TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Evaluare" android:layout_marginTop="12dp" android:textStyle="bold"/>
+<RatingBar android:id="@+id/rating" android:layout_width="wrap_content" android:layout_height="wrap_content" android:numStars="5" android:rating="3" android:stepSize="1"/>
+<Button android:id="@+id/salveaza" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:text="Salveaza husa"/>
+</LinearLayout></ScrollView>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/adauga" android:title="Adauga husa" />
+    <item android:id="@+id/adauga2" android:title="Adauga husa - varianta 2" />
+    <item android:id="@+id/lista" android:title="Vezi toate husele" />
+    <item android:id="@+id/popcorn" android:title="Popcorn" />
+    <item android:id="@+id/vreme" android:title="Vreme" />
+</menu>
