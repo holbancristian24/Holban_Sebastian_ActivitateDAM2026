@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:padding="24dp" android:gravity="center" android:orientation="vertical">
+        <Button android:id="@+id/adauga" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Adauga husa" android:onClick="adaugaHusa" />
+        <Button android:id="@+id/lista" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Lista huse" android:onClick="afiseazaHuse" />
+        <Button android:id="@+id/cauta" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Cauta husa" android:onClick="cautaHusa" />
+        <Button android:id="@+id/fisier" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Vezi fisierul" android:onClick="afiseazaFisier" />
+        <Button android:id="@+id/favorite" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Favorite" android:onClick="afiseazaFavorite" />
+        <Button android:id="@+id/setari" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Setari" android:onClick="deschideSetari" />
+    </LinearLayout>
+</ScrollView>
